@@ -1,0 +1,49 @@
+{
+  "purpose": "Criterion 3 benchmark: daily candles for the Nifty Total Market index (the 750-stock universe). Same response shape as the stock call; compute the same 1-year return and compare.",
+  "reference_stock": {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  "source_doc": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data",
+  "request": {
+    "method": "GET",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_INDEX%7CNIFTY%20TOTAL%20MKT/days/1/2026-12-09/2025-12-09",
+    "headers": {
+      "Accept": "application/json",
+      "Authorization": "Bearer {your_access_token}"
+    }
+  },
+  "sample_200_response_verbatim_from_upstox_docs": {
+    "status": "success",
+    "data": {
+      "candles": [
+        [
+          "2025-01-01T00:00:00+05:30",
+          53.1,
+          53.95,
+          51.6,
+          52.05,
+          235519861,
+          0
+        ],
+        [
+          "2025-02-01T00:00:00+05:30",
+          50.35,
+          56.85,
+          49.35,
+          52.8,
+          1004998611,
+          0
+        ]
+      ]
+    }
+  },
+  "warning": "The 200 body below is Upstox's documentation example for a different company/instrument. Field names and types are real; the numbers are NOT HDFC Bank data.",
+  "notes": [
+    "Instrument key taken from the Upstox NSE instrument master. Nifty 50 is NSE_INDEX|Nifty 50 if the client wants that instead.",
+    "Index candles may carry volume 0.",
+    "Check that the index history reaches back far enough for the backtest."
+  ]
+}

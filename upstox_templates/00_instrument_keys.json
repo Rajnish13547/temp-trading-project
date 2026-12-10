@@ -1,0 +1,50 @@
+{
+  "source": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz (Upstox NSE instrument master, fetched 2026-12-10)",
+  "instruments": [
+    {
+      "segment": "NSE_INDEX",
+      "name": "Nifty 50",
+      "exchange": "NSE",
+      "instrument_type": "INDEX",
+      "instrument_key": "NSE_INDEX|Nifty 50",
+      "exchange_token": "26000",
+      "trading_symbol": "NIFTY",
+      "cas_eligible": true
+    },
+    {
+      "segment": "NSE_EQ",
+      "name": "HDFC BANK LTD",
+      "exchange": "NSE",
+      "isin": "INE040A01034",
+      "instrument_type": "EQ",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "lot_size": 1,
+      "freeze_quantity": 100000.0,
+      "exchange_token": "1333",
+      "tick_size": 5.0,
+      "trading_symbol": "HDFCBANK",
+      "short_name": "HDFC Bank",
+      "qty_multiplier": 1.0,
+      "security_type": "NORMAL",
+      "cas_eligible": true
+    },
+    {
+      "segment": "NSE_INDEX",
+      "name": "NIFTY TOTAL MKT",
+      "exchange": "NSE",
+      "instrument_type": "INDEX",
+      "instrument_key": "NSE_INDEX|NIFTY TOTAL MKT",
+      "exchange_token": "26075",
+      "trading_symbol": "NIFTY TOTAL MKT"
+    },
+    {
+      "segment": "NSE_INDEX",
+      "name": "Nifty 500",
+      "exchange": "NSE",
+      "instrument_type": "INDEX",
+      "instrument_key": "NSE_INDEX|Nifty 500",
+      "exchange_token": "26004",
+      "trading_symbol": "NIFTY 500"
+    }
+  ]
+}

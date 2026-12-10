@@ -1,0 +1,57 @@
+{
+  "purpose": "Cross-check only: gives sector benchmark values for P/E, P/B, ROA, ROE, ROCE and EV/EBITDA. It does NOT give PAT margin, so it cannot replace criterion 2.",
+  "reference_stock": {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  "source_doc": "https://upstox.com/developer/api-documentation/get-key-ratios",
+  "request": {
+    "method": "GET",
+    "url": "https://api.upstox.com/v2/fundamentals/INE040A01034/key-ratios",
+    "headers": {
+      "Accept": "application/json",
+      "Authorization": "Bearer {your_access_token}"
+    }
+  },
+  "sample_200_response_verbatim_from_upstox_docs": {
+    "status": "success",
+    "data": [
+      {
+        "name": "P/E",
+        "company_value": "20.15",
+        "sector_value": "12.46"
+      },
+      {
+        "name": "P/B",
+        "company_value": "2.13",
+        "sector_value": "1.53"
+      },
+      {
+        "name": "ROA",
+        "company_value": "4.39%",
+        "sector_value": "7.54%"
+      },
+      {
+        "name": "ROE",
+        "company_value": "8.94%",
+        "sector_value": "16.46%"
+      },
+      {
+        "name": "ROCE",
+        "company_value": "10.39%",
+        "sector_value": "16.9%"
+      },
+      {
+        "name": "EV/EBITDA",
+        "company_value": "10.25",
+        "sector_value": "6.94"
+      }
+    ]
+  },
+  "warning": "The 200 body below is Upstox's documentation example for a different company/instrument. Field names and types are real; the numbers are NOT HDFC Bank data.",
+  "notes": [
+    "Values are strings (for example \"8.94%\"), so parse before comparing."
+  ]
+}

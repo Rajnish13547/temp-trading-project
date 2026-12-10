@@ -1,0 +1,58 @@
+{
+  "purpose": "Criterion 2: Upstox-defined competitor list. Fetch income statements for each competitor and average their PAT margins.",
+  "reference_stock": {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  "source_doc": "https://upstox.com/developer/api-documentation/get-competitors",
+  "request": {
+    "method": "GET",
+    "url": "https://api.upstox.com/v2/fundamentals/INE040A01034/competitors",
+    "headers": {
+      "Accept": "application/json",
+      "Authorization": "Bearer {your_access_token}"
+    }
+  },
+  "sample_200_response_verbatim_from_upstox_docs": {
+    "status": "success",
+    "data": [
+      {
+        "instrument_key": "NSE_EQ|INE242A01010",
+        "company_profile": "Indian Oil Corporation Limited is an India-based oil company. The Company's segments include Petroleum Products, Petrochemicals, Gas, and Other Business Activities. Its business interests span the entire hydrocarbon value-chain, ranging from refining, pipeline transportation and marketing to exploration and production of petrochemicals, natural gas and alternative energy.",
+        "sector": "Refineries",
+        "sector_market_cap_inr": {
+          "value": 204334.32,
+          "unit": "crore",
+          "formatted": "204,334.32 Cr"
+        },
+        "sector_market_cap_usd": {
+          "value": 22.7,
+          "unit": "billion",
+          "formatted": "$22.70B"
+        }
+      },
+      {
+        "instrument_key": "NSE_EQ|INE029A01011",
+        "company_profile": "Bharat Petroleum Corporation Limited is an India-based company, which is engaged in the refining of crude oil and marketing of petroleum products. Its segments include Downstream Petroleum and Exploration & Production of Hydrocarbons.",
+        "sector": "Refineries",
+        "sector_market_cap_inr": {
+          "value": 131391.64,
+          "unit": "crore",
+          "formatted": "131,391.64 Cr"
+        },
+        "sector_market_cap_usd": {
+          "value": 14.6,
+          "unit": "billion",
+          "formatted": "$14.60B"
+        }
+      }
+    ]
+  },
+  "warning": "The 200 body below is Upstox's documentation example for a different company/instrument. Field names and types are real; the numbers are NOT HDFC Bank data.",
+  "notes": [
+    "Returns instrument_key per competitor (EXCHANGE|ISIN), a business description and Upstox's own sector label (not the NSE four-tier tags).",
+    "The competitor list size is unknown until a live call; compare with the NSE Basic Industry peer set in data/nifty750_with_industry_tiers_2026-12-08.csv."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "purpose": "Criteria 3 and 4: daily OHLCV for HDFC Bank. 1-year return = close(latest) / close(one year earlier) - 1; 100 DMA = mean of the last 100 daily closes.",
+  "reference_stock": {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  "source_doc": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data",
+  "request": {
+    "method": "GET",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE040A01034/days/1/2026-12-09/2025-12-09",
+    "headers": {
+      "Accept": "application/json",
+      "Authorization": "Bearer {your_access_token}"
+    }
+  },
+  "sample_200_response_verbatim_from_upstox_docs": {
+    "status": "success",
+    "data": {
+      "candles": [
+        [
+          "2025-01-01T00:00:00+05:30",
+          53.1,
+          53.95,
+          51.6,
+          52.05,
+          235519861,
+          0
+        ],
+        [
+          "2025-02-01T00:00:00+05:30",
+          50.35,
+          56.85,
+          49.35,
+          52.8,
+          1004998611,
+          0
+        ]
+      ]
+    }
+  },
+  "warning": "The 200 body below is Upstox's documentation example for a different company/instrument. Field names and types are real; the numbers are NOT HDFC Bank data.",
+  "notes": [
+    "Candle layout: [timestamp, open, high, low, close, volume, open_interest]. Candles come newest first.",
+    "URL order is to_date THEN from_date.",
+    "Daily data goes back to January 2000, up to 1 decade per request. Limits: 50 requests/second, 500/minute, 2,000 per 30 minutes.",
+    "Documented sample is for another instrument. Confirm that prices are adjusted for splits and bonuses (HDFC Bank had a 1:1 bonus in 2025, if I recall correctly; a good test case) as the client expects adjusted history."
+  ]
+}

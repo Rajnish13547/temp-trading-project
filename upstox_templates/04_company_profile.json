@@ -1,0 +1,37 @@
+{
+  "purpose": "Context: business description and Upstox sector label for the stock.",
+  "reference_stock": {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  "source_doc": "https://upstox.com/developer/api-documentation/get-company-profile",
+  "request": {
+    "method": "GET",
+    "url": "https://api.upstox.com/v2/fundamentals/INE040A01034/profile",
+    "headers": {
+      "Accept": "application/json",
+      "Authorization": "Bearer {your_access_token}"
+    }
+  },
+  "sample_200_response_verbatim_from_upstox_docs": {
+    "status": "success",
+    "data": {
+      "company_profile": "Reliance Industries Limited is engaged in the activities of hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewables, retail and digital services.",
+      "sector": "Refineries",
+      "sector_market_cap_inr": {
+        "value": 1942866.05,
+        "unit": "crore",
+        "formatted": "1,942,866.05 Cr"
+      },
+      "sector_market_cap_usd": {
+        "value": 215.87,
+        "unit": "billion",
+        "formatted": "$215.87B"
+      }
+    }
+  },
+  "warning": "The 200 body below is Upstox's documentation example for a different company/instrument. Field names and types are real; the numbers are NOT HDFC Bank data.",
+  "notes": []
+}
