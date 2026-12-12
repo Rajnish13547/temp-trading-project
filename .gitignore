@@ -8,3 +8,6 @@ instructions.md
 /team_tasks/
 *.rar
 *.zip
+
+# project notes (local only)
+project-notes.*
