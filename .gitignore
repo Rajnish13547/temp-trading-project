@@ -2,3 +2,9 @@
 # raw meeting artifacts (name the client; keep out of the public repo)
 transcript.md
 instructions.md
+
+# local working folders and archives
+/P[1-6]/
+/team_tasks/
+*.rar
+*.zip
