@@ -1,0 +1,617 @@
+==========================================================================================
+THE 34 VIRAT KOHLI STOCKS: WHY EACH ONE QUALIFIES
+Stocks screened: Nifty 750     Data as of: 9 December 2026
+==========================================================================================
+
+==========================================================================================
+1. WHAT IS A VIRAT KOHLI STOCK?
+==========================================================================================
+
+A stock that is in top form on both counts: the business is more profitable than before,
+and the share price is doing better than the market and better than its own industry. To
+get the name, a stock must pass ALL FOUR tests below. Passing three is not enough.
+
+==========================================================================================
+2. THE FOUR TESTS
+==========================================================================================
+
+Test 1: PAT margin at an all-time high
+   PAT margin is the profit left after tax out of every Rs 100 of income. The latest
+   quarter (July to September 2026) must be a profit, and higher than every earlier
+   quarter we have.
+
+Test 2: Beats the average stock
+   The share price rise over 1 year must be more than the average rise of all Nifty 750
+   stocks (+13.6%). It is a simple average: every company counts equally.
+
+Test 3: Price above the 100-day moving average (100 DMA)
+   The latest price must be higher than the average closing price of the last 100 trading
+   days. This shows the price trend is still up.
+
+Test 4: Beats its industry
+   The 1-year share price rise must be more than the average of all companies in the same
+   industry. It is a simple average: every company counts equally, big or small.
+
+
+==========================================================================================
+3. HOW 750 STOCKS BECAME 34
+==========================================================================================
+
+Start                                   750 stocks
+After Test 1 (record PAT margin)        114 stocks   (636 removed)
+After Test 2 (beats 750 average)         59 stocks   ( 55 removed)
+After Test 3 (above 100 DMA)             38 stocks   ( 21 removed)
+After Test 4 (beats industry)            34 stocks   (  4 removed)
+
+Some stocks were removed because data was missing, not because they performed badly: 9 at
+Test 1 and 5 at Test 2.
+
+==========================================================================================
+4. THE 34 AT A GLANCE (ranked by 1-year price rise)
+==========================================================================================
+
+No. Symbol       Sector                     PAT margin   1Y rise  Above DMA  Industry
+------------------------------------------------------------------------------------------
+1   ATHERENERG   Automobile and Auto Compon      0.08%   +211.1%      26.3%    +18.1%
+2   SKYGOLD      Consumer Durables               5.41%   +172.9%       6.8%     +0.8%
+3   LAURUSLABS   Healthcare                     19.65%   +166.6%      32.7%    +40.9%
+4   ICIL         Textiles                        7.88%   +144.6%      48.6%    +32.9%
+5   WELSPUNLIV   Textiles                        5.98%   +107.3%      35.8%    +32.9%
+6   DIVISLAB     Healthcare                     29.89%   +100.6%      32.6%    +40.9%
+7   PGIL         Textiles                        6.98%    +97.3%      24.2%    +32.9%
+8   ENTERO       Consumer Services               2.91%    +77.4%      11.6%     -1.4%
+9   SHYAMMETL    Capital Goods                   8.53%    +72.2%      20.3%    +24.5%
+10  SOLARINDS    Chemicals                      18.39%    +62.2%       3.5%    +28.2%
+11  ANTHEM       Healthcare                     32.31%    +61.9%      17.3%    +40.9%
+12  PVRINOX      Media, Entertainment & Pub     12.30%    +60.4%      26.6%    +23.7%
+13  BSE          Financial Services             51.20%    +59.4%      17.2%    +18.3%
+14  KTKBANK      Financial Services             15.60%    +58.7%       1.5%    +15.1%
+15  VIJAYA       Healthcare                     22.69%    +57.3%       9.3%    +20.0%
+16  ANGELONE     Financial Services             23.39%    +56.7%      25.1%    +18.3%
+17  EMCURE       Healthcare                     11.51%    +56.1%      10.4%    +40.9%
+18  NYKAA        Consumer Services               3.37%    +54.4%      12.2%     -1.4%
+19  KALYANKJIL   Consumer Durables               4.14%    +53.9%      18.7%     +0.8%
+20  GESHIP       Services                       69.57%    +52.5%      13.7%    +31.7%
+21  BELRISE      Automobile and Auto Compon      6.00%    +49.9%       1.0%    +21.2%
+22  ACE          Capital Goods                  16.70%    +43.3%      15.9%    +14.6%
+23  UNIONBANK    Financial Services             16.88%    +42.5%      13.9%    +15.1%
+24  PCJEWELLER   Consumer Durables              31.36%    +41.6%      19.6%     +0.8%
+25  JAYNECOIND   Capital Goods                  10.45%    +38.3%       6.5%    +24.5%
+26  FEDERALBNK   Financial Services             15.83%    +36.2%       1.9%    +15.1%
+27  RBLBANK      Financial Services              9.22%    +36.1%       6.1%    +15.1%
+28  WELENT       Construction                   27.59%    +32.8%       0.4%    -10.5%
+29  PNB          Financial Services             14.49%    +31.0%      25.1%    +15.1%
+30  METROPOLIS   Healthcare                     14.85%    +30.0%       9.8%    +20.0%
+31  DCBBANK      Financial Services             10.27%    +27.0%       4.3%    +15.1%
+32  TECHM        Information Technology          9.95%    +24.1%      15.8%     -8.0%
+33  OBEROIRLTY   Realty                         45.58%    +18.3%       6.8%     -3.8%
+34  DLF          Realty                        103.23%    +15.1%      13.9%     -3.8%
+------------------------------------------------------------------------------------------
+Above DMA = how far the price is above its 100 DMA.  Industry = industry average 1Y rise.
+
+By sector:
+  Financial Services (8): BSE, KTKBANK, ANGELONE, UNIONBANK, FEDERALBNK, RBLBANK, PNB,
+      DCBBANK
+  Healthcare (6): LAURUSLABS, DIVISLAB, ANTHEM, VIJAYA, EMCURE, METROPOLIS
+  Capital Goods (3): SHYAMMETL, ACE, JAYNECOIND
+  Consumer Durables (3): SKYGOLD, KALYANKJIL, PCJEWELLER
+  Textiles (3): ICIL, WELSPUNLIV, PGIL
+  Automobile and Auto Components (2): ATHERENERG, BELRISE
+  Consumer Services (2): ENTERO, NYKAA
+  Realty (2): OBEROIRLTY, DLF
+  Chemicals (1): SOLARINDS
+  Construction (1): WELENT
+  Information Technology (1): TECHM
+  Media, Entertainment & Publication (1): PVRINOX
+  Services (1): GESHIP
+
+==========================================================================================
+5. STOCK BY STOCK: WHY EACH ONE QUALIFIES
+==========================================================================================
+
+1. Ather Energy Ltd. (ATHERENERG)
+   Sector: Automobile and Auto Components  |  Sub-sector: 2/3 Wheelers
+
+   PASS 1  Record margin: keeps Rs 0.08 of every Rs 100 as profit. Earlier best was a loss
+           (-4.06%). Latest quarterly profit: Rs 1 crore.
+   PASS 2  Beats average: price up 211.1% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 197.5 points.
+   PASS 3  Uptrend: price Rs 2,006.00 is 26.3% above its 100 DMA of Rs 1,588.74.
+   PASS 4  Beats industry: price up 211.1%, while the average of 12 stocks in Automobiles
+           was +18.1%. Ahead by 193.0 points.
+
+   Watch out:
+   - Profit is barely above zero. It is a record only because earlier quarters were
+     losses.
+
+------------------------------------------------------------------------------------------
+2. SKY GOLD AND DIAMONDS Ltd. (SKYGOLD)
+   Sector: Consumer Durables  |  Sub-sector: Gems, Jewellery And Watches
+
+   PASS 1  Record margin: keeps Rs 5.41 of every Rs 100 as profit. Earlier best was Rs
+           5.21. Latest quarterly profit: Rs 129 crore.
+   PASS 2  Beats average: price up 172.9% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 159.3 points.
+   PASS 3  Uptrend: price Rs 890.55 is 6.8% above its 100 DMA of Rs 834.07.
+   PASS 4  Beats industry: price up 172.9%, while the average of 38 stocks in Consumer
+           Durables was +0.8%. Ahead by 172.2 points.
+
+   Watch out:
+   - New margin high is only 0.20 points above the old one.
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+3. Laurus Labs Ltd. (LAURUSLABS)
+   Sector: Healthcare  |  Sub-sector: Pharmaceuticals
+
+   PASS 1  Record margin: keeps Rs 19.65 of every Rs 100 as profit. Earlier best was Rs
+           17.79. Latest quarterly profit: Rs 436 crore.
+   PASS 2  Beats average: price up 166.6% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 153.0 points.
+   PASS 3  Uptrend: price Rs 2,715.50 is 32.7% above its 100 DMA of Rs 2,046.62.
+   PASS 4  Beats industry: price up 166.6%, while the average of 48 stocks in
+           Pharmaceuticals & Biotechnology was +40.9%. Ahead by 125.7 points.
+
+------------------------------------------------------------------------------------------
+4. Indo Count Industries Ltd. (ICIL)
+   Sector: Textiles  |  Sub-sector: Other Textile Products
+
+   PASS 1  Record margin: keeps Rs 7.88 of every Rs 100 as profit. Earlier best was Rs
+           5.24. Latest quarterly profit: Rs 132 crore.
+   PASS 2  Beats average: price up 144.6% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 131.0 points.
+   PASS 3  Uptrend: price Rs 697.50 is 48.6% above its 100 DMA of Rs 469.23.
+   PASS 4  Beats industry: price up 144.6%, while the average of 12 stocks in Textiles &
+           Apparels was +32.9%. Ahead by 111.7 points.
+
+   Watch out:
+   - Margin jumped sharply from the earlier best. Check for one-time income.
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+5. Welspun Living Ltd. (WELSPUNLIV)
+   Sector: Textiles  |  Sub-sector: Other Textile Products
+
+   PASS 1  Record margin: keeps Rs 5.98 of every Rs 100 as profit. Earlier best was Rs
+           5.82. Latest quarterly profit: Rs 170 crore.
+   PASS 2  Beats average: price up 107.3% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 93.7 points.
+   PASS 3  Uptrend: price Rs 291.90 is 35.8% above its 100 DMA of Rs 214.92.
+   PASS 4  Beats industry: price up 107.3%, while the average of 12 stocks in Textiles &
+           Apparels was +32.9%. Ahead by 74.4 points.
+
+   Watch out:
+   - New margin high is only 0.16 points above the old one.
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+6. Divi's Laboratories Ltd. (DIVISLAB)
+   Sector: Healthcare  |  Sub-sector: Pharmaceuticals
+
+   PASS 1  Record margin: keeps Rs 29.89 of every Rs 100 as profit. Earlier best was Rs
+           28.69. Latest quarterly profit: Rs 1,127 crore.
+   PASS 2  Beats average: price up 100.6% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 87.0 points.
+   PASS 3  Uptrend: price Rs 12,628.00 is 32.6% above its 100 DMA of Rs 9,524.60.
+   PASS 4  Beats industry: price up 100.6%, while the average of 48 stocks in
+           Pharmaceuticals & Biotechnology was +40.9%. Ahead by 59.7 points.
+
+------------------------------------------------------------------------------------------
+7. Pearl Global Industries Ltd. (PGIL)
+   Sector: Textiles  |  Sub-sector: Garments & Apparels
+
+   PASS 1  Record margin: keeps Rs 6.98 of every Rs 100 as profit. Earlier best was Rs
+           6.49. Latest quarterly profit: Rs 126 crore.
+   PASS 2  Beats average: price up 97.3% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 83.7 points.
+   PASS 3  Uptrend: price Rs 1,533.50 is 24.2% above its 100 DMA of Rs 1,234.44.
+   PASS 4  Beats industry: price up 97.3%, while the average of 12 stocks in Textiles &
+           Apparels was +32.9%. Ahead by 64.4 points.
+
+   Watch out:
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+8. Entero Healthcare Solutions Ltd. (ENTERO)
+   Sector: Consumer Services  |  Sub-sector: Distributors
+
+   PASS 1  Record margin: keeps Rs 2.91 of every Rs 100 as profit. Earlier best was Rs
+           2.68. Latest quarterly profit: Rs 61 crore.
+   PASS 2  Beats average: price up 77.4% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 63.8 points.
+   PASS 3  Uptrend: price Rs 1,812.90 is 11.6% above its 100 DMA of Rs 1,624.85.
+   PASS 4  Beats industry: price up 77.4%, while the average of 23 stocks in Retailing was
+           -1.4%. Ahead by 78.8 points.
+
+   Watch out:
+   - New margin high is only 0.23 points above the old one.
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+9. Shyam Metalics and Energy Ltd. (SHYAMMETL)
+   Sector: Capital Goods  |  Sub-sector: Iron & Steel Products
+
+   PASS 1  Record margin: keeps Rs 8.53 of every Rs 100 as profit. Earlier best was Rs
+           6.51. Latest quarterly profit: Rs 511 crore.
+   PASS 2  Beats average: price up 72.2% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 58.6 points.
+   PASS 3  Uptrend: price Rs 1,359.00 is 20.3% above its 100 DMA of Rs 1,129.34.
+   PASS 4  Beats industry: price up 72.2%, while the average of 59 stocks in Industrial
+           Products was +24.5%. Ahead by 47.7 points.
+
+------------------------------------------------------------------------------------------
+10. Solar Industries India Ltd. (SOLARINDS)
+   Sector: Chemicals  |  Sub-sector: Explosives
+
+   PASS 1  Record margin: keeps Rs 18.39 of every Rs 100 as profit. Earlier best was Rs
+           18.15. Latest quarterly profit: Rs 650 crore.
+   PASS 2  Beats average: price up 62.2% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 48.6 points.
+   PASS 3  Uptrend: price Rs 20,200.00 is 3.5% above its 100 DMA of Rs 19,512.32.
+   PASS 4  Beats industry: price up 62.2%, while the average of 29 stocks in Chemicals &
+           Petrochemicals was +28.2%. Ahead by 34.0 points.
+
+   Watch out:
+   - New margin high is only 0.24 points above the old one.
+
+------------------------------------------------------------------------------------------
+11. Anthem Biosciences Ltd. (ANTHEM)
+   Sector: Healthcare  |  Sub-sector: Pharmaceuticals
+
+   PASS 1  Record margin: keeps Rs 32.31 of every Rs 100 as profit. Earlier best was Rs
+           28.93. Latest quarterly profit: Rs 211 crore.
+   PASS 2  Beats average: price up 61.9% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 48.3 points.
+   PASS 3  Uptrend: price Rs 1,041.80 is 17.3% above its 100 DMA of Rs 888.50.
+   PASS 4  Beats industry: price up 61.9%, while the average of 48 stocks in
+           Pharmaceuticals & Biotechnology was +40.9%. Ahead by 21.0 points.
+
+------------------------------------------------------------------------------------------
+12. PVR INOX Ltd. (PVRINOX)
+   Sector: Media, Entertainment & Publication  |  Sub-sector: Film Production,
+   Distribution & Exhibition
+
+   PASS 1  Record margin: keeps Rs 12.30 of every Rs 100 as profit. Earlier best was Rs
+           10.39. Latest quarterly profit: Rs 263 crore.
+   PASS 2  Beats average: price up 60.4% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 46.8 points.
+   PASS 3  Uptrend: price Rs 1,699.30 is 26.6% above its 100 DMA of Rs 1,342.51.
+   PASS 4  Beats industry: price up 60.4%, while the average of 8 stocks in Entertainment
+           was +23.7%. Ahead by 36.6 points.
+
+------------------------------------------------------------------------------------------
+13. BSE Ltd. (BSE)
+   Sector: Financial Services  |  Sub-sector: Exchange and Data Platform
+
+   PASS 1  Record margin: keeps Rs 51.20 of every Rs 100 as profit. Earlier best was Rs
+           50.58. Latest quarterly profit: Rs 808 crore.
+   PASS 2  Beats average: price up 59.4% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 45.8 points.
+   PASS 3  Uptrend: price Rs 4,114.50 is 17.2% above its 100 DMA of Rs 3,509.86.
+   PASS 4  Beats industry: price up 59.4%, while the average of 23 stocks in Capital
+           Markets was +18.3%. Ahead by 41.1 points.
+
+   Watch out:
+   - Lagged the Nifty 500 over the last 6 months (+3.0% vs +8.7%).
+
+------------------------------------------------------------------------------------------
+14. Karnataka Bank Ltd. (KTKBANK)
+   Sector: Financial Services  |  Sub-sector: Private Sector Bank
+
+   PASS 1  Record margin: keeps Rs 15.60 of every Rs 100 as profit. Earlier best was Rs
+           15.36. Latest quarterly profit: Rs 436 crore.
+   PASS 2  Beats average: price up 58.7% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 45.1 points.
+   PASS 3  Uptrend: price Rs 324.20 is 1.5% above its 100 DMA of Rs 319.37.
+   PASS 4  Beats industry: price up 58.7%, while the average of 34 stocks in Banks was
+           +15.1%. Ahead by 43.7 points.
+
+   Watch out:
+   - New margin high is only 0.24 points above the old one.
+   - Price is only 1.5% above the 100 DMA, so it could easily slip below.
+
+------------------------------------------------------------------------------------------
+15. Vijaya Diagnostic Centre Ltd. (VIJAYA)
+   Sector: Healthcare  |  Sub-sector: Healthcare Service Provider
+
+   PASS 1  Record margin: keeps Rs 22.69 of every Rs 100 as profit. Earlier best was Rs
+           22.08. Latest quarterly profit: Rs 59 crore.
+   PASS 2  Beats average: price up 57.3% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 43.7 points.
+   PASS 3  Uptrend: price Rs 1,598.60 is 9.3% above its 100 DMA of Rs 1,462.30.
+   PASS 4  Beats industry: price up 57.3%, while the average of 16 stocks in Healthcare
+           Services was +20.0%. Ahead by 37.3 points.
+
+------------------------------------------------------------------------------------------
+16. Angel One Ltd. (ANGELONE)
+   Sector: Financial Services  |  Sub-sector: Stockbroking & Allied
+
+   PASS 1  Record margin: keeps Rs 23.39 of every Rs 100 as profit. Earlier best was Rs
+           22.23. Latest quarterly profit: Rs 335 crore.
+   PASS 2  Beats average: price up 56.7% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 43.1 points.
+   PASS 3  Uptrend: price Rs 388.35 is 25.1% above its 100 DMA of Rs 310.41.
+   PASS 4  Beats industry: price up 56.7%, while the average of 23 stocks in Capital
+           Markets was +18.3%. Ahead by 38.4 points.
+
+------------------------------------------------------------------------------------------
+17. Emcure Pharmaceuticals Ltd. (EMCURE)
+   Sector: Healthcare  |  Sub-sector: Pharmaceuticals
+
+   PASS 1  Record margin: keeps Rs 11.51 of every Rs 100 as profit. Earlier best was Rs
+           11.31. Latest quarterly profit: Rs 325 crore.
+   PASS 2  Beats average: price up 56.1% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 42.5 points.
+   PASS 3  Uptrend: price Rs 2,199.00 is 10.4% above its 100 DMA of Rs 1,992.04.
+   PASS 4  Beats industry: price up 56.1%, while the average of 48 stocks in
+           Pharmaceuticals & Biotechnology was +40.9%. Ahead by 15.2 points.
+
+   Watch out:
+   - New margin high is only 0.20 points above the old one.
+
+------------------------------------------------------------------------------------------
+18. FSN E-Commerce Ventures Ltd. (NYKAA)
+   Sector: Consumer Services  |  Sub-sector: E-Retail/ E- Commerce
+
+   PASS 1  Record margin: keeps Rs 3.37 of every Rs 100 as profit. Earlier best was Rs
+           2.97. Latest quarterly profit: Rs 101 crore.
+   PASS 2  Beats average: price up 54.4% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 40.8 points.
+   PASS 3  Uptrend: price Rs 381.40 is 12.2% above its 100 DMA of Rs 340.07.
+   PASS 4  Beats industry: price up 54.4%, while the average of 23 stocks in Retailing was
+           -1.4%. Ahead by 55.8 points.
+
+   Watch out:
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+19. Kalyan Jewellers India Ltd. (KALYANKJIL)
+   Sector: Consumer Durables  |  Sub-sector: Gems, Jewellery And Watches
+
+   PASS 1  Record margin: keeps Rs 4.14 of every Rs 100 as profit. Earlier best was Rs
+           4.02. Latest quarterly profit: Rs 427 crore.
+   PASS 2  Beats average: price up 53.9% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 40.3 points.
+   PASS 3  Uptrend: price Rs 709.10 is 18.7% above its 100 DMA of Rs 597.14.
+   PASS 4  Beats industry: price up 53.9%, while the average of 38 stocks in Consumer
+           Durables was +0.8%. Ahead by 53.2 points.
+
+   Watch out:
+   - New margin high is only 0.12 points above the old one.
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+20. Great Eastern Shipping Co. Ltd. (GESHIP)
+   Sector: Services  |  Sub-sector: Shipping
+
+   PASS 1  Record margin: keeps Rs 69.57 of every Rs 100 as profit. Earlier best was Rs
+           69.08. Latest quarterly profit: Rs 1,269 crore.
+   PASS 2  Beats average: price up 52.5% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 38.9 points.
+   PASS 3  Uptrend: price Rs 1,656.20 is 13.7% above its 100 DMA of Rs 1,456.17.
+   PASS 4  Beats industry: price up 52.5%, while the average of 8 stocks in Transport
+           Services was +31.7%. Ahead by 20.8 points.
+
+   Watch out:
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+21. Belrise Industries Ltd. (BELRISE)
+   Sector: Automobile and Auto Components  |  Sub-sector: Auto Components & Equipments
+
+   PASS 1  Record margin: keeps Rs 6.00 of every Rs 100 as profit. Earlier best was Rs
+           5.59. Latest quarterly profit: Rs 167 crore.
+   PASS 2  Beats average: price up 49.9% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 36.3 points.
+   PASS 3  Uptrend: price Rs 235.15 is 1.0% above its 100 DMA of Rs 232.92.
+   PASS 4  Beats industry: price up 49.9%, while the average of 36 stocks in Auto
+           Components was +21.2%. Ahead by 28.6 points.
+
+   Watch out:
+   - Price is only 1.0% above the 100 DMA, so it could easily slip below.
+   - Lagged the Nifty 500 over the last 6 months (+0.2% vs +8.7%).
+
+------------------------------------------------------------------------------------------
+22. Action Construction Equipment Ltd. (ACE)
+   Sector: Capital Goods  |  Sub-sector: Construction Vehicles
+
+   PASS 1  Record margin: keeps Rs 16.70 of every Rs 100 as profit. Earlier best was Rs
+           14.15. Latest quarterly profit: Rs 164 crore.
+   PASS 2  Beats average: price up 43.3% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 29.7 points.
+   PASS 3  Uptrend: price Rs 1,332.20 is 15.9% above its 100 DMA of Rs 1,149.36.
+   PASS 4  Beats industry: price up 43.3%, while the average of 6 stocks in Agricultural,
+           Commercial & Construction Vehicles was +14.6%. Ahead by 28.7 points.
+
+------------------------------------------------------------------------------------------
+23. Union Bank of India (UNIONBANK)
+   Sector: Financial Services  |  Sub-sector: Public Sector Bank
+
+   PASS 1  Record margin: keeps Rs 16.88 of every Rs 100 as profit. Earlier best was Rs
+           16.76. Latest quarterly profit: Rs 5,537 crore.
+   PASS 2  Beats average: price up 42.5% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 28.9 points.
+   PASS 3  Uptrend: price Rs 211.00 is 13.9% above its 100 DMA of Rs 185.33.
+   PASS 4  Beats industry: price up 42.5%, while the average of 34 stocks in Banks was
+           +15.1%. Ahead by 27.4 points.
+
+   Watch out:
+   - New margin high is only 0.12 points above the old one.
+
+------------------------------------------------------------------------------------------
+24. PC Jeweller Ltd. (PCJEWELLER)
+   Sector: Consumer Durables  |  Sub-sector: Gems, Jewellery And Watches
+
+   PASS 1  Record margin: keeps Rs 31.36 of every Rs 100 as profit. Earlier best was Rs
+           25.39. Latest quarterly profit: Rs 331 crore.
+   PASS 2  Beats average: price up 41.6% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 28.0 points.
+   PASS 3  Uptrend: price Rs 15.49 is 19.6% above its 100 DMA of Rs 12.95.
+   PASS 4  Beats industry: price up 41.6%, while the average of 38 stocks in Consumer
+           Durables was +0.8%. Ahead by 40.8 points.
+
+   Watch out:
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+25. Jayaswal Neco Industries Ltd. (JAYNECOIND)
+   Sector: Capital Goods  |  Sub-sector: Castings & Forgings
+
+   PASS 1  Record margin: keeps Rs 10.45 of every Rs 100 as profit. Earlier best was Rs
+           9.65. Latest quarterly profit: Rs 230 crore.
+   PASS 2  Beats average: price up 38.3% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 24.7 points.
+   PASS 3  Uptrend: price Rs 97.48 is 6.5% above its 100 DMA of Rs 91.55.
+   PASS 4  Beats industry: price up 38.3%, while the average of 59 stocks in Industrial
+           Products was +24.5%. Ahead by 13.8 points.
+
+   Watch out:
+   - Lagged the Nifty 500 over the last 6 months (+7.7% vs +8.7%).
+
+------------------------------------------------------------------------------------------
+26. Federal Bank Ltd. (FEDERALBNK)
+   Sector: Financial Services  |  Sub-sector: Private Sector Bank
+
+   PASS 1  Record margin: keeps Rs 15.83 of every Rs 100 as profit. Earlier best was Rs
+           15.24. Latest quarterly profit: Rs 1,568 crore.
+   PASS 2  Beats average: price up 36.2% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 22.6 points.
+   PASS 3  Uptrend: price Rs 353.60 is 1.9% above its 100 DMA of Rs 347.02.
+   PASS 4  Beats industry: price up 36.2%, while the average of 34 stocks in Banks was
+           +15.1%. Ahead by 21.1 points.
+
+   Watch out:
+   - Price is only 1.9% above the 100 DMA, so it could easily slip below.
+
+------------------------------------------------------------------------------------------
+27. RBL Bank Ltd. (RBLBANK)
+   Sector: Financial Services  |  Sub-sector: Private Sector Bank
+
+   PASS 1  Record margin: keeps Rs 9.22 of every Rs 100 as profit. Earlier best was Rs
+           5.09. Latest quarterly profit: Rs 498 crore.
+   PASS 2  Beats average: price up 36.1% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 22.5 points.
+   PASS 3  Uptrend: price Rs 411.00 is 6.1% above its 100 DMA of Rs 387.46.
+   PASS 4  Beats industry: price up 36.1%, while the average of 34 stocks in Banks was
+           +15.1%. Ahead by 21.0 points.
+
+   Watch out:
+   - Margin jumped sharply from the earlier best. Check for one-time income.
+
+------------------------------------------------------------------------------------------
+28. Welspun Enterprises Ltd. (WELENT)
+   Sector: Construction  |  Sub-sector: Civil Construction
+
+   PASS 1  Record margin: keeps Rs 27.59 of every Rs 100 as profit. Earlier best was Rs
+           13.24. Latest quarterly profit: Rs 296 crore.
+   PASS 2  Beats average: price up 32.8% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 19.2 points.
+   PASS 3  Uptrend: price Rs 683.05 is 0.4% above its 100 DMA of Rs 680.02.
+   PASS 4  Beats industry: price up 32.8%, while the average of 23 stocks in Construction
+           was -10.5%. Ahead by 43.3 points.
+
+   Watch out:
+   - Margin jumped sharply from the earlier best. Check for one-time income.
+   - Price is only 0.4% above the 100 DMA, so it could easily slip below.
+
+------------------------------------------------------------------------------------------
+29. Punjab National Bank (PNB)
+   Sector: Financial Services  |  Sub-sector: Public Sector Bank
+
+   PASS 1  Record margin: keeps Rs 14.49 of every Rs 100 as profit. Earlier best was Rs
+           14.39. Latest quarterly profit: Rs 5,532 crore.
+   PASS 2  Beats average: price up 31.0% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 17.4 points.
+   PASS 3  Uptrend: price Rs 153.52 is 25.1% above its 100 DMA of Rs 122.72.
+   PASS 4  Beats industry: price up 31.0%, while the average of 34 stocks in Banks was
+           +15.1%. Ahead by 16.0 points.
+
+   Watch out:
+   - New margin high is only 0.10 points above the old one.
+
+------------------------------------------------------------------------------------------
+30. Metropolis Healthcare Ltd. (METROPOLIS)
+   Sector: Healthcare  |  Sub-sector: Healthcare Service Provider
+
+   PASS 1  Record margin: keeps Rs 14.85 of every Rs 100 as profit. Earlier best was Rs
+           12.53. Latest quarterly profit: Rs 75 crore.
+   PASS 2  Beats average: price up 30.0% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 16.4 points.
+   PASS 3  Uptrend: price Rs 625.25 is 9.8% above its 100 DMA of Rs 569.47.
+   PASS 4  Beats industry: price up 30.0%, while the average of 16 stocks in Healthcare
+           Services was +20.0%. Ahead by 10.0 points.
+
+------------------------------------------------------------------------------------------
+31. DCB Bank Ltd. (DCBBANK)
+   Sector: Financial Services  |  Sub-sector: Private Sector Bank
+
+   PASS 1  Record margin: keeps Rs 10.27 of every Rs 100 as profit. Earlier best was Rs
+           9.77. Latest quarterly profit: Rs 236 crore.
+   PASS 2  Beats average: price up 27.0% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 13.4 points.
+   PASS 3  Uptrend: price Rs 215.75 is 4.3% above its 100 DMA of Rs 206.77.
+   PASS 4  Beats industry: price up 27.0%, while the average of 34 stocks in Banks was
+           +15.1%. Ahead by 12.0 points.
+
+------------------------------------------------------------------------------------------
+32. Tech Mahindra Ltd. (TECHM)
+   Sector: Information Technology  |  Sub-sector: Computers - Software & Consulting
+
+   PASS 1  Record margin: keeps Rs 9.95 of every Rs 100 as profit. Earlier best was Rs
+           9.46. Latest quarterly profit: Rs 1,610 crore.
+   PASS 2  Beats average: price up 24.1% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 10.5 points.
+   PASS 3  Uptrend: price Rs 962.25 is 15.8% above its 100 DMA of Rs 830.79.
+   PASS 4  Beats industry: price up 24.1%, while the average of 34 stocks in IT - Software
+           was -8.0%. Ahead by 32.1 points.
+
+   Watch out:
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+33. Oberoi Realty Ltd. (OBEROIRLTY)
+   Sector: Realty  |  Sub-sector: Residential, Commercial Projects
+
+   PASS 1  Record margin: keeps Rs 45.58 of every Rs 100 as profit. Earlier best was Rs
+           42.66. Latest quarterly profit: Rs 762 crore.
+   PASS 2  Beats average: price up 18.3% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 4.7 points.
+   PASS 3  Uptrend: price Rs 1,924.70 is 6.8% above its 100 DMA of Rs 1,801.37.
+   PASS 4  Beats industry: price up 18.3%, while the average of 19 stocks in Realty was
+           -3.8%. Ahead by 22.2 points.
+
+   Watch out:
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+34. DLF Ltd. (DLF)
+   Sector: Realty  |  Sub-sector: Residential, Commercial Projects
+
+   PASS 1  Record margin: keeps Rs 103.23 of every Rs 100 as profit. Earlier best was Rs
+           69.93. Latest quarterly profit: Rs 1,301 crore.
+   PASS 2  Beats average: price up 15.1% in 1 year, average of Nifty 750 stocks up 13.6%.
+           Ahead by 1.5 points.
+   PASS 3  Uptrend: price Rs 788.00 is 13.9% above its 100 DMA of Rs 691.76.
+   PASS 4  Beats industry: price up 15.1%, while the average of 19 stocks in Realty was
+           -3.8%. Ahead by 18.9 points.
+
+   Watch out:
+   - Margin is above 100%, meaning profit is bigger than the reported revenue, probably
+     because of other or joint-venture income. Verify against the company's filing.
+   - Margin record is based on only 5 quarters of data.
+
+------------------------------------------------------------------------------------------
+
+==========================================================================================
+6. PLEASE KEEP IN MIND
+==========================================================================================
+
+- "All-time high" means the highest in the data we have: 8 quarters (2 years) for most
+  stocks, only 5 quarters for some. Older years have not been checked.
+- Quarterly results come from Screener.in for some companies and Yahoo Finance for others.
+  The two define income slightly differently, so compare margins between companies with
+  care.
+- Share prices are from Yahoo Finance.
+- The tests do not check whether a stock is expensive, how much debt it has, or the
+  quality of its management.
+- A price that rose in the past may not keep rising. This is not advice to buy or sell.

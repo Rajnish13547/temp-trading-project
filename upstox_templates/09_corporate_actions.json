@@ -1,0 +1,63 @@
+{
+  "purpose": "Flow box \"Corporate Actions\": dividends, bonus, splits and rights with ex-dates. Use it to test whether the candle history is adjusted (for example around a bonus ex-date).",
+  "reference_stock": {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  "source_doc": "https://upstox.com/developer/api-documentation/get-corporate-actions",
+  "request": {
+    "method": "GET",
+    "url": "https://api.upstox.com/v2/fundamentals/INE040A01034/corporate-actions",
+    "headers": {
+      "Accept": "application/json",
+      "Authorization": "Bearer {your_access_token}"
+    }
+  },
+  "sample_200_response_verbatim_from_upstox_docs": {
+    "status": "success",
+    "data": [
+      {
+        "name": "Dividend",
+        "expiry_date": "14 Aug 2025",
+        "amount": 5.5,
+        "ratio": null,
+        "event_details": [
+          {
+            "name": "Announcement date",
+            "value": "25 Apr 2025"
+          },
+          {
+            "name": "Ex dividend date",
+            "value": "14 Aug 2025"
+          },
+          {
+            "name": "Record date",
+            "value": "14 Aug 2025"
+          },
+          {
+            "name": "Dividend type",
+            "value": "Final"
+          },
+          {
+            "name": "Amount",
+            "value": "5.5"
+          },
+          {
+            "name": "Dividend %",
+            "value": "55.0"
+          },
+          {
+            "name": "Details",
+            "value": "Rs.5.5000 per share(55%)Final Dividend"
+          }
+        ]
+      }
+    ]
+  },
+  "warning": "The 200 body below is Upstox's documentation example for a different company/instrument. Field names and types are real; the numbers are NOT HDFC Bank data.",
+  "notes": [
+    "ratio is a string such as \"1:1\" for bonus and split, null otherwise; expiry_date is the ex-date or effective date."
+  ]
+}
